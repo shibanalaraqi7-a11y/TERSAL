@@ -1,0 +1,6 @@
+{
+  "name": "ترسال",
+  "description": "تطبيق ترسال للرسائل الفورية المشفرة، المكالمات الصوتية والمرئية، الحالات المؤقتة، وإدارة المجموعات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
